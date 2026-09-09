@@ -1,14 +1,14 @@
 ---
 title: "Crew"
 image: ""
-langs: ["en"]
+langs: ["en","it"]
 ---
 
 {{< lang "en" >}}
 
 [**artemisia666**](#artemisia666), [**Ick_**](#ick_), [**b00leant**](#b00leant), [**slippedbit**](#slipped-bit), [**krish**](#krish),[**daimonchip**](#daimonchip)
 
-## art_emisia666
+## artemisia666
 
 ![image](/media/content/artemisia666.png "avatar")
 
@@ -80,5 +80,73 @@ Bass, glitches, and sudden fractures emerge like omens inside an overloaded mach
 The name Daimon is rooted in ancient Greek mythology: a guiding spirit, a liminal force between human instinct and the divine unknown.
 His music embodies this presence—a restless entity made of circuit and impulse, half machine, half myth.
 Founder of the Square Terror Collective with Ick__ and b00leant, member of 8bit Italy, creator of the Micromusic Italy Sunday Jam, and co-organizer of the Stranger Bits events in Berlin with 0r4.
+
+{{< /lang >}}
+
+{{< lang "it" >}}
+
+[**artemisia666**](#it-artemisia666), [**Ick_**](#it-ick), [**b00leant**](#it-b00leant), [**slippedbit**](#it-slipped-bit), [**krish**](#it-krish),[**daimonchip**](#it-daimonchip)
+
+## artemisia666 {#it-artemisia666}
+
+![image](/media/content/artemisia666.png "avatar")
+
+L'unico e inimitabile output video di STC. All'inizio del 2025 è entrata nel collettivo come creatrice di photozine con la GameBoy Camera.
+
+![image](/media/content/artemisiapic-6.png)
+
+Abbiamo scoperto un modo per convertire le immagini bitmap grezze della GameBoy Camera in file .png grazie all'[arduino–gameboy-printer-emulator](https://mofosyne.github.io/arduino-gameboy-printer-emulator/) di mofosyne; una volta completata la conversione, ha iniziato a lavorare alle sue photozine.
+
+Dopo un po' ha proposto di contribuire alla nostra musica dal vivo con delle visuals glitchate e si è messa a cercare tutto l'hardware più vecchio e più economico che riusciva a trovare.
+Nonostante non avesse alcuna esperienza nella manipolazione video, ha collegato tutti i dispositivi trovati con metri di cavi e ha costruito il suo setup video personale, composto da:
+un mixer Panasonic WJ AVE-5, PlayStation 2, Game Boy Color + Camera, un dirty video mixer, una videocamera Panasonic handicam e vari CRT trovati per strada.
+
+Durante le performance crea visuals psichedeliche e pesantemente glitchate, che spaziano da riprese della messa del papa a scene di film iconici come Pink Flamingos ed Eraserhead, passando per screensaver di Windows XP. Non è raro vedere due controller sul palco: il pubblico è invitato a sfidarsi in battaglie senza esclusione di colpi a Tekken 4, mixate e glitchate in tempo reale.
+Nei contesti più tranquilli, oltre a creare zine fotografiche, produce stampe in grande formato di immagini a 2 bit, installazioni video e accarezza l'elettricità statica degli schermi CRT.
+
+## Ick_ {#it-ick}
+
+![image](/media/content/ick-birra.jpg "avatar")
+
+Ick_ è un tentativo di rompere il binario Chiptune/Videogioco e tutto ciò che ne deriva. Il suo suono è sporco e aggressivo, lontano dall'8-Bit music melodica e allegra del mainstream. Spazia dal techno al gabber, ma con radici nell'hardcore e sempre con un'attitudine punk. Ick_ è la prova che anche un vecchio Game Boy del 1985 può essere un'arma.
+
+## b00leant {#it-b00leant}
+
+![image](/media/content/b00leant-pro.jpg "avatar")
+
+b00leant prende forma nel 2017, esplorando vari ambiti della cyber art.
+Con Square Terror persegue un approccio chiptune non convenzionale, cercando di distruggere l'immaginario retro e gioioso che si nasconde dietro la musica 8-bit.
+Il suo suono è prevalentemente techno, spaziando da sonorità taglienti e marcescenti a ritmi più ipnotici e oscuri.
+
+Con Square Terror porta avanti progetti di live coding, attività di divulgazione/workshop e performance artistiche.
+
+## krish {#it-krish}
+
+![image](/media/content/krish.jpg "avatar")
+
+Questo è Krish.
+Musicista elettronico non convenzionale e distorto.
+Costruisce, ripara, hackera dispositivi musicali.
+Suona musica dal vivo e ha progetti DIY su:
+live coding 8-bit, software e hardware audio/video personalizzati, circuit bending,
+C64, GB, GBA, drum synth.
+
+## slipped bit {#it-slipped-bit}
+
+![image](/media/content/slippedbit.jpg "avatar")
+
+Ama le macchine musicali. Poi ha comprato un Game Boy nel 2015. Suona ancora bassi grassi su quel Game Boy. Si muove tra tekno, breakbeat e bass music.
+
+## daimonchip {#it-daimonchip}
+
+![image](/media/content/daimon.png "avatar")
+
+Daimon Chip è un artista di chipmusic nato a Roma e residente a Berlino. Forgia il suono della sua musica con un Nintendo Game Boy, trasformando una console portatile in un veicolo di caos sonoro pensato per muovere i corpi e invocare il delirio sulla pista da ballo.
+Ispirato da Hip Hop, Techno, Tekno, Hardcore e Drum & Bass, costruisce scenari 8-bit ad alta velocità dove pressione, melodia ed emozione si intrecciano in distorsione, rumore e ritmi spezzati.
+Tra 160 e 170 BPM, la musica non si sviluppa; si manifesta e si scontra.
+Bass, glitch e fratture improvvise emergono come presagi dentro una macchina sovraccarica al cuore di un rave senza fine.
+Il nome Daimon affonda le radici nella mitologia greca antica: uno spirito guida, una forza liminale tra l'istinto umano e l'ignoto divino.
+La sua musica incarna questa presenza — un'entità inquieta fatta di circuito e impulso, metà macchina, metà mito.
+Fondatore del collettivo Square Terror con Ick__ e b00leant, membro di 8bit Italy, creatore del Micromusic Italy Sunday Jam e co-organizzatore degli eventi Stranger Bits a Berlino con 0r4.
 
 {{< /lang >}}
