@@ -176,7 +176,6 @@ ul { margin:0px 0px 30px 0px; }
 .notice { max-width: 700px; padding:20px; border:2px solid black;  }
 ul.nobull li {list-style-type: none}
 
-
 /* Theme */
 
 @media (prefers-color-scheme: dark) {

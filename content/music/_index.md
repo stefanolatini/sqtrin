@@ -13,9 +13,6 @@ langs: ["en","it"]
 - krish: **TBA**
 - slipped bit: **TBA**
 
-## Square Terror Industries (WIP)
-We're planning to bring our collective to a brand new discographic front, say tuned!
-
 {{< /lang >}}
 
 {{< lang "it" >}}
@@ -27,7 +24,8 @@ We're planning to bring our collective to a brand new discographic front, say tu
 - krish: **TBA**
 - slipped bit: **TBA**
 
-## Square Terror Industries (WIP)
-
-Stiamo lavorando per portare il collettivo su un nuovo fronte discografico, restate sintonizzatә
 {{< /lang >}}
+
+## Square Terror Industries
+
+- {{< bandcamp album="444612228" title="Terrore Quadrato Vol. 6" >}}
