@@ -6,7 +6,7 @@
     {{ range .Pages }}
     <li class="card-article">
       <a href="{{ .RelPermalink }}">
-        {{ with .Params.image }}
+        {{ with .Params.thumbnail | default .Params.image }}
         <div class="article-featured" style="background-image: url('{{ . }}');"></div>
         {{ else }}
         <div class="article-featured article-featured--empty"></div>
