@@ -1,0 +1,5 @@
+{{ define "main" }}
+<section class="industries{{ if and .Params.langs (gt (len .Params.langs) 1) }} has-multilang{{ end }}">
+  {{ with .Content }}<div class="content">{{ . }}</div>{{ end }}
+</section>
+{{ end }}

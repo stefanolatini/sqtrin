@@ -176,6 +176,43 @@ ul { margin:0px 0px 30px 0px; }
 .notice { max-width: 700px; padding:20px; border:2px solid black;  }
 ul.nobull li {list-style-type: none}
 
+.industries .content {
+  background: #111;
+  color: white;
+  padding: clamp(20px, 4vw, 36px);
+}
+
+.industries .content a {
+  color: inherit;
+}
+
+.industries .content hr {
+  border: 0;
+  border-top: 1px solid white;
+  margin: 28px 0;
+}
+
+.industries .content h3 {
+  font-size: clamp(20px, 3vw, 28px);
+  letter-spacing: 0.03em;
+}
+
+.industries .content iframe {
+  display: block;
+}
+
+.page_events .content a[href$="#terrore-quadrato-60-bootleg"] {
+  display: inline-block;
+  border: 2px solid currentColor;
+  padding: 10px 14px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.page_events .content a[href$="#terrore-quadrato-60-bootleg"]:hover {
+  text-decoration: underline;
+}
+
 /* Theme */
 
 @media (prefers-color-scheme: dark) {
