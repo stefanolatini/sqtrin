@@ -1,13 +1,13 @@
 {{ define "main" }}
 <section class="home{{ if and .Params.langs (gt (len .Params.langs) 1) }} has-multilang{{ end }}">
-  <div class="hero">
-    <!--<h1>{{ site.Title }}</h1>-->
-    <!--<p class="tagline">{{ site.Params.description }}</p>-->
+  <div class="home-hero">
+    {{ with .Params.image }}
+    <img src="{{ . | relURL }}" alt="{{ $.Params.image_alt }}" class="home-cover">
+    {{ end }}
+    {{ with .Params.taglines }}
+    <h1 class="home-tagline">{{ range $lang, $tagline := . }}<span class="lang-block" data-lang="{{ $lang }}">{{ $tagline }}</span>{{ end }}</h1>
+    {{ end }}
   </div>
-
-  {{ with .Params.image }}
-  <img src="{{ . | relURL }}" alt="{{ $.Params.image_alt }}" loading="lazy" class="home-cover">
-  {{ end }}
 
   {{ with .Content }}<div class="content">{{ . }}</div>{{ end }}
 
@@ -61,7 +61,7 @@
       {{ range $currentItems }}
       <li class="card-article">
         <a href="{{ .RelPermalink }}">
-          {{ with .Params.image }}
+          {{ with .Params.thumbnail | default .Params.image }}
           <div class="article-featured" style="background-image: url('{{ . }}');"></div>
           {{ else }}
           <div class="article-featured article-featured--empty"></div>
@@ -90,7 +90,7 @@
           {{ range index $byYear . }}
           <li class="card-article">
             <a href="{{ .RelPermalink }}">
-              {{ with .Params.image }}
+              {{ with .Params.thumbnail | default .Params.image }}
               <div class="article-featured" style="background-image: url('{{ . }}');"></div>
               {{ else }}
               <div class="article-featured article-featured--empty"></div>

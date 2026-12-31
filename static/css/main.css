@@ -120,6 +120,51 @@ main p { line-height: 25px; font-size:16px; margin-top: 0px; max-width:700px }
 main p.item-description { font-style: italic; }
 main > ul { line-height: 25px; max-width: 700px; }
 
+body.page_home main {
+  margin-inline: auto;
+}
+
+.home-hero {
+  position: relative;
+  margin-bottom: 30px;
+  background: #111;
+}
+
+.home-hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(transparent 45%, rgba(0, 0, 0, 0.7));
+  pointer-events: none;
+}
+
+.home-hero .home-cover {
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  object-position: center;
+  margin: 0;
+}
+
+.home-tagline {
+  position: absolute;
+  z-index: 1;
+  top: 75%;
+  left: clamp(16px, 4vw, 36px);
+  right: clamp(16px, 4vw, 36px);
+  transform: translateY(-50%);
+  margin: 0;
+  color: white;
+  font-size: clamp(18px, 3.5vw, 34px);
+  font-style: italic;
+  line-height: 1.15;
+  text-shadow: 0 2px 8px #000;
+}
+
+.home .grid-articles {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+}
+
 figure {margin:0; padding-bottom: 20px}
 figcaption {font-size: 14px;padding: 2px}
 

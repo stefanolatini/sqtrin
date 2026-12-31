@@ -2,6 +2,7 @@
 title: "FIELDS.SAV"
 date: 2026-09-12
 description: "Approccio sinestetico a bassissima risoluzione"
+thumbnail: "/media/content/fields-sav-10.jpg"
 langs: ["it"]
 ---
 

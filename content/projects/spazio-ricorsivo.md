@@ -2,6 +2,7 @@
 title: "SPAZIO RICORSIVO"
 date: 2026-09-12
 description: ""
+thumbnail: "/media/content/spazio-ricorsivo-05.jpg"
 langs: ["it"]
 ---
 
