@@ -211,15 +211,6 @@ body.page_crew main {
   margin: 0 0 24px;
 }
 
-.page_crew .page > h1::before {
-  content: "/// SQUARE TERROR";
-  display: block;
-  margin-bottom: 8px;
-  font: bold 12px monospace;
-  letter-spacing: 0.12em;
-  opacity: 0.65;
-}
-
 .page_crew .content > .lang-block > ul:first-child {
   display: flex;
   flex-wrap: wrap;
