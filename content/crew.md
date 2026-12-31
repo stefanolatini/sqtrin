@@ -1,16 +1,22 @@
 ---
 title: "Crew"
+type: "crew"
 image: ""
 langs: ["en","it"]
 ---
 
 {{< lang "en" >}}
 
-[**artemisia666**](#artemisia666), [**Ick_**](#ick_), [**b00leant**](#b00leant), [**slippedbit**](#slipped-bit), [**krish**](#krish),[**daimonchip**](#daimonchip)
+- [artemisia666](#artemisia666)
+- [Ick_](#ick_)
+- [b00leant](#b00leant)
+- [slippedbit](#slipped-bit)
+- [krish](#krish)
+- [daimonchip](#daimonchip)
 
 ## artemisia666
 
-![image](/media/content/artemisia666.png "avatar")
+![artemisia666](/media/content/artemisia666.png "avatar")
 
 The one and only video output of STC. At the beginning of 2025 she entered the collective as GB photozine maker.
 
@@ -28,13 +34,13 @@ In calmer settings, in addition to creating photographic zines, she produces lar
 
 ## Ick_
 
-![image](/media/content/ick-birra.jpg "avatar")
+![Ick_](/media/content/ick-birra.jpg "avatar")
 
 Ick_ is an attempt to break the Chiptune/Video Game binary and everything that comes with it. Its sound is dirty and aggressive, breaking away from the mainstream melodic and upbeat 8-Bit music. It ranges from techno to gabber, but, coming from hardcore, always with a punk attitude. Ick_ is proof that even an old 1985 Gameboy can be a weapon.
 
 ## b00leant
 
-![image](/media/content/b00leant-pro.jpg "avatar")
+![b00leant](/media/content/b00leant-pro.jpg "avatar")
 
 b00leant took shape in 2017, exploring various fields of cyber art.
 With Square Terror, he pursues an unconventional chiptune approach, seeking to destroy the cheerful retro imagery that lies behind 8-bit music.
@@ -44,7 +50,7 @@ With Square Terror, he pursues live coding projects, dissemination/workshops, an
 
 ## krish
 
-![image](/media/content/krish.jpg "avatar")
+![krish](/media/content/krish.jpg "avatar")
 
 This is Krish. 
 He's an unconventional & twisted dark electronic musician
@@ -65,13 +71,13 @@ For now, the project exists only for the Game Boy Advance, but he plans to devel
 
 ## slipped bit
 
-![image](/media/content/slippedbit.jpg "avatar")
+![slipped bit](/media/content/slippedbit.jpg "avatar")
 
 Loves music machines. Then bought a Game Boy in 2015. He's still playing fat basses on that Game Boy. Ranges across tekno, breakbeat and bass music. 
 
 ## daimonchip
 
-![image](/media/content/daimon.png "avatar")
+![daimonchip](/media/content/daimon.png "avatar")
 
 Daimon Chip is a chipmusic artist born in Rome and based in Berlin. He forges the sound of his music using a Nintendo Game Boy, transforming a portable console into a vehicle of sonic chaos designed to move bodies and invoke delirium on the dance floor.
 Informed by Hip Hop, Techno, Tekno, Hardcore, and Drum & Bass, he constructs fast-paced 8-bit scenarios where pressure, melody, and emotion intertwine in distortion, noise, and broken rhythms.
@@ -85,11 +91,16 @@ Founder of the Square Terror Collective with Ick__ and b00leant, member of 8bit 
 
 {{< lang "it" >}}
 
-[**artemisia666**](#it-artemisia666), [**Ick_**](#it-ick), [**b00leant**](#it-b00leant), [**slippedbit**](#it-slipped-bit), [**krish**](#it-krish),[**daimonchip**](#it-daimonchip)
+- [artemisia666](#it-artemisia666)
+- [Ick_](#it-ick)
+- [b00leant](#it-b00leant)
+- [slippedbit](#it-slipped-bit)
+- [krish](#it-krish)
+- [daimonchip](#it-daimonchip)
 
 ## artemisia666 {#it-artemisia666}
 
-![image](/media/content/artemisia666.png "avatar")
+![artemisia666](/media/content/artemisia666.png "avatar")
 
 L'unico e inimitabile output video di STC. All'inizio del 2025 è entrata nel collettivo come creatrice di photozine con la GameBoy Camera.
 
@@ -106,13 +117,13 @@ Nei contesti più tranquilli, oltre a creare zine fotografiche, produce stampe i
 
 ## Ick_ {#it-ick}
 
-![image](/media/content/ick-birra.jpg "avatar")
+![Ick_](/media/content/ick-birra.jpg "avatar")
 
 Ick_ è un tentativo di rompere il binario Chiptune/Videogioco e tutto ciò che ne deriva. Il suo suono è sporco e aggressivo, lontano dall'8-Bit music melodica e allegra del mainstream. Spazia dal techno al gabber, ma con radici nell'hardcore e sempre con un'attitudine punk. Ick_ è la prova che anche un vecchio Game Boy del 1985 può essere un'arma.
 
 ## b00leant {#it-b00leant}
 
-![image](/media/content/b00leant-pro.jpg "avatar")
+![b00leant](/media/content/b00leant-pro.jpg "avatar")
 
 b00leant prende forma nel 2017, esplorando vari ambiti della cyber art.
 Con Square Terror persegue un approccio chiptune non convenzionale, cercando di distruggere l'immaginario retro e gioioso che si nasconde dietro la musica 8-bit.
@@ -122,7 +133,7 @@ Con Square Terror porta avanti progetti di live coding, attività di divulgazion
 
 ## krish {#it-krish}
 
-![image](/media/content/krish.jpg "avatar")
+![krish](/media/content/krish.jpg "avatar")
 
 Questo è Krish.
 Musicista elettronico non convenzionale e distorto.
@@ -133,13 +144,13 @@ C64, GB, GBA, drum synth.
 
 ## slipped bit {#it-slipped-bit}
 
-![image](/media/content/slippedbit.jpg "avatar")
+![slipped bit](/media/content/slippedbit.jpg "avatar")
 
 Ama le macchine musicali. Poi ha comprato un Game Boy nel 2015. Suona ancora bassi grassi su quel Game Boy. Si muove tra tekno, breakbeat e bass music.
 
 ## daimonchip {#it-daimonchip}
 
-![image](/media/content/daimon.png "avatar")
+![daimonchip](/media/content/daimon.png "avatar")
 
 Daimon Chip è un artista di chipmusic nato a Roma e residente a Berlino. Forgia il suono della sua musica con un Nintendo Game Boy, trasformando una console portatile in un veicolo di caos sonoro pensato per muovere i corpi e invocare il delirio sulla pista da ballo.
 Ispirato da Hip Hop, Techno, Tekno, Hardcore e Drum & Bass, costruisce scenari 8-bit ad alta velocità dove pressione, melodia ed emozione si intrecciano in distorsione, rumore e ritmi spezzati.

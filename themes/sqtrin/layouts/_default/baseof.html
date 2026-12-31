@@ -131,7 +131,9 @@
         <span class="logo-text">{{ site.Title }}</span>
         {{ end }}
       </a>
-      {{ range site.Menus.main }}{{ if ne .Name "home" }}<span class="nav-sep" aria-hidden="true">•</span> <a href="{{ .URL }}" data-nav-key="{{ .Name }}"{{ if eq $.RelPermalink .URL }} class="active"{{ end }}>{{ .Name }}</a>{{ end }}{{ end }}
+      <div class="nav-links">
+        {{ range site.Menus.main }}{{ if ne .Name "home" }}<span class="nav-sep" aria-hidden="true">•</span> <a href="{{ .URL }}" data-nav-key="{{ .Name }}"{{ if eq $.RelPermalink .URL }} class="active"{{ end }}>{{ .Name }}</a>{{ end }}{{ end }}
+      </div>
     </nav>
     <div class="header-lang-toggle" aria-label="language selector">
       <button class="lang-btn" data-lang="en">EN</button>

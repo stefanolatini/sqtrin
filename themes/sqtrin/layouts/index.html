@@ -60,7 +60,7 @@
     <ul class="grid-articles">
       {{ range $currentItems }}
       <li class="card-article">
-        <a href="{{ .RelPermalink }}">
+        <a href="{{ if and (eq .Section "music") .Params.bandcamp }}{{ .Params.bandcamp }}{{ else }}{{ .RelPermalink }}{{ end }}">
           {{ with .Params.thumbnail | default .Params.image }}
           <div class="article-featured" style="background-image: url('{{ . }}');"></div>
           {{ else }}
@@ -89,7 +89,7 @@
         <ul class="grid-articles">
           {{ range index $byYear . }}
           <li class="card-article">
-            <a href="{{ .RelPermalink }}">
+            <a href="{{ if and (eq .Section "music") .Params.bandcamp }}{{ .Params.bandcamp }}{{ else }}{{ .RelPermalink }}{{ end }}">
               {{ with .Params.thumbnail | default .Params.image }}
               <div class="article-featured" style="background-image: url('{{ . }}');"></div>
               {{ else }}

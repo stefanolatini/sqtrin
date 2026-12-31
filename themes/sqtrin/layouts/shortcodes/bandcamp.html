@@ -3,4 +3,4 @@
   style="border: 0; width: 100%; height: 120px;"
   src="https://bandcamp.com/EmbeddedPlayer/album={{ .Get "album" }}/size=large/bgcol=333333/linkcol=0f91ff/tracklist=false/artwork=small/transparent=true/"
   seamless
->{{ with .Get "url" }}<a href="{{ . }}">{{ $.Get "title" | default "Bandcamp release" }}</a>{{ end }}</iframe>
+>{{ with .Get "url" | default .Page.Params.bandcamp }}<a href="{{ . }}">{{ $.Get "title" | default "Bandcamp release" }}</a>{{ end }}</iframe>
