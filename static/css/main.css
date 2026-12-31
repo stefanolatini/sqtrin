@@ -129,7 +129,7 @@ nav.main-nav .nav-links { display: contents; }
     padding: 0 clamp(3px, 0.75vw, 8px);
     border: 1px solid currentColor;
     border-radius: 0;
-    font-size: clamp(11px, 3.1vw, 16px);
+    font-size: 12px;
     white-space: nowrap;
   }
 
@@ -239,6 +239,7 @@ body.page_crew main {
   border-top: 2px solid currentColor;
   padding-top: 24px;
   margin: 36px 0 18px;
+  font-family: monospace;
   font-size: clamp(24px, 4vw, 34px);
   overflow-wrap: anywhere;
   scroll-margin-top: 20px;
@@ -389,7 +390,9 @@ ul.nobull li {list-style-type: none}
 .industry-release-label,
 .card-type,
 .card-date,
-.event-meta {
+.event-meta,
+.page_events .list > h2[data-i18n="past"],
+.page_events .list > h2[data-i18n="upcoming"] {
   font-family: monospace;
 }
 
