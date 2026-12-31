@@ -28,4 +28,4 @@ langs: ["en","it"]
 
 ## Square Terror Industries
 
-- {{< bandcamp album="444612228" title="Terrore Quadrato Vol. 6" >}}
+{{< bandcamp album="444612228" title="Terrore Quadrato Vol.6 by Square Terror Industries" url="https://squareterrorindustries.bandcamp.com/album/terrore-quadrato-vol-6" >}}
