@@ -98,13 +98,37 @@ nav.main-nav a { font-size:25px; font-weight:bold; text-transform:capitalize; te
 nav.main-nav a.nav-home { line-height:1; }
 nav.main-nav .nav-sep { font-size:20px; }
 
-@media (max-width: 600px) {
-  nav.main-nav a:first-child img { width: 45px;height: 45px;}
-  nav.main-nav { flex-wrap:wrap; justify-content:center;}
-  nav.main-nav .nav-home { flex:0 0 100%; justify-content:center; margin-bottom:10px; }
-  nav.main-nav span.nav-sep:first-of-type {
-	display: none;
-}
+@media (max-width: 768px) {
+  nav.main-nav {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+    padding: 12px 0;
+  }
+
+  nav.main-nav .nav-sep { display: none; }
+  nav.main-nav .nav-home { flex: 0 0 100%; justify-content: center; margin-bottom: 8px; }
+  nav.main-nav .nav-home img { width: 45px; height: 45px; }
+
+  nav.main-nav a:not(.nav-home) {
+    box-sizing: border-box;
+    justify-content: center;
+    min-height: 44px;
+    padding: 0 14px;
+    border: 1px solid currentColor;
+    border-radius: 999px;
+    font-size: 18px;
+  }
+
+  nav.main-nav a:not(.nav-home):is(:hover, :focus-visible, .active) {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+
+  nav.main-nav a:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 3px;
+  }
 }
 
 main { padding: 0px 45px 45px 45px; max-width:900px; }
@@ -283,9 +307,15 @@ ul.nobull li {list-style-type: none}
   padding: clamp(18px, 3vw, 28px);
 }
 
+.industry-release-label,
+.card-type,
+.card-date,
+.event-meta {
+  font-family: monospace;
+}
+
 .industry-release-label {
   color: #aaa;
-  font-family: monospace;
   font-size: 12px;
   font-weight: bold;
   letter-spacing: 0.12em;
