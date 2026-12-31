@@ -173,7 +173,7 @@ body.page_home main {
 .home-tagline {
   position: absolute;
   z-index: 1;
-  top: 75%;
+  top: 85%;
   left: clamp(16px, 4vw, 36px);
   right: clamp(16px, 4vw, 36px);
   transform: translateY(-50%);
