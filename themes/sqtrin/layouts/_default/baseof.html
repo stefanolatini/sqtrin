@@ -14,7 +14,7 @@
   <link rel="icon" type="image/png" sizes="32x32" href="{{ "/media/interface/favicon-32x32.png" | relURL }}">
   <link rel="icon" type="image/png" sizes="16x16" href="{{ "/media/interface/favicon-16x16.png" | relURL }}">
   <link rel="apple-touch-icon" sizes="180x180" href="{{ "/media/interface/apple-touch-icon.png" | relURL }}">
-  <link rel="stylesheet" href="{{ "css/main.css" | relURL }}">
+  <link rel="stylesheet" href="{{ "css/main.css" | relURL }}?v={{ readFile "static/css/main.css" | sha256 }}">
   {{ with site.Params.favicon }}<link rel="shortcut icon" type="image/png" href="{{ . | relURL }}">{{ end }}
   <script>!function(){var l=localStorage.getItem('sq-lang');document.documentElement.dataset.lang=(l==='en'?'en':'it');}();</script>
   <style>html[data-lang] .has-multilang .lang-block{display:none}html[data-lang="en"] .has-multilang .lang-block[data-lang="en"],html[data-lang="it"] .has-multilang .lang-block[data-lang="it"]{display:block}</style>

@@ -62,7 +62,7 @@ ul.event-items { list-style-type: none; padding: 0; margin: 0; }
 .event-detail-flyer img {
   width: 100%;
   height: clamp(150px, 40vw, 260px);
-  object-fit: cover;
+  object-fit: contain;
   object-position: center;
   margin: 0;
 }
