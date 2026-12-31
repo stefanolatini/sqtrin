@@ -1,5 +1,5 @@
 ---
-title: "TERRORE QUADRATO 6.0 [BOOTLEG]"
+title: "TERRORE QUADRATO 6.0"
 date: 2026-06-26
 bandcamp: "https://squareterrorindustries.bandcamp.com/album/terrore-quadrato-vol-6"
 thumbnail: "/media/content/tq6.png"
