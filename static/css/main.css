@@ -240,15 +240,15 @@ body.page_crew main {
   padding-top: 24px;
   margin: 36px 0 18px;
   font-family: monospace;
-  font-size: clamp(24px, 4vw, 34px);
+  font-size: clamp(13.2px, 2.2vw, 18.7px);
+  opacity: 0.6;
   overflow-wrap: anywhere;
   scroll-margin-top: 20px;
 }
 
 .page_crew .content > .lang-block > h2::before {
   content: "/// ";
-  font: bold 0.55em monospace;
-  opacity: 0.6;
+  font: inherit;
 }
 
 .page_crew .content img.avatar {
