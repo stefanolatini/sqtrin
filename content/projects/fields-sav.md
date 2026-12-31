@@ -1,6 +1,7 @@
 ---
 title: "FIELDS.SAV"
 date: 2026-09-12
+author: "artemisia666, b00leant"
 description: "Approccio sinestetico a bassissima risoluzione"
 thumbnail: "/media/content/fields-sav-10.jpg"
 langs: ["it"]

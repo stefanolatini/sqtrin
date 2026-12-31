@@ -1,6 +1,7 @@
 ---
 title: "SPAZIO RICORSIVO"
 date: 2026-09-12
+author: "artemisia666"
 description: ""
 thumbnail: "/media/content/spazio-ricorsivo-05.jpg"
 langs: ["it"]
@@ -30,5 +31,7 @@ lo spazio stesso.
 Il video diventa non qualcosa da osservare passivamente, ma un ambiente
 da abitare, creando distorsioni, colori e lasciando tracce con ogni
 movimento
+
+
 
 {{< /lang >}}
