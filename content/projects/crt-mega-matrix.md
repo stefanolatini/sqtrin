@@ -1,6 +1,7 @@
 ---
 title: "CRT MEGA MATRIX"
 date: 2026-09-12
+draft: true
 description: "Mosaico a tubo catodico"
 langs: ["it"]
 ---

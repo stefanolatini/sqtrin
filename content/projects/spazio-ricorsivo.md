@@ -9,6 +9,7 @@ langs: ["it"]
 
 _Installazione presentata all'[**EQUINOX_10**](https://www.instagram.com/p/DV_X41wjMzc/) di PISA_
 
+![Visual astratto creato da un feedback video](/media/content/spazio-ricorsivo-05.jpg)
 
 Le mostre frontali mi annoiano. Il mio percorso nella videoarte è appena
 iniziato, ma so esattamente cosa non voglio: costringere il pubblico a

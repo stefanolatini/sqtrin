@@ -9,6 +9,8 @@ langs: ["it"]
 
 Frutto della collaborazione fra art_emisia666 e b00leant, questa sezione di M*CRO è un viaggio sinestetico nella capitale attraverso gli occhi e le orecchie di un processore DMG-01, il cuore pulsante di un GameBoy.
 
+![Una persona con una Game Boy Camera davanti a una delle opere esposte](/media/content/fields-sav-20.jpg)
+
 ## Incipit
 
 Nel lontano 2016 comprai la mia GameBoy Camera a Porta Portese. La montai sull’omonima console che avevo comprato sul ciglio di una strada qualche anno prima.
@@ -44,9 +46,13 @@ Infine abbiamo compilato il tutto nella cosiddetta ROM, eseguendo il tutto dalla
 
 6 gigantografie in scala di grigi 2-bit (4 colori) di luoghi con iconico e riconoscibile rumore ambientale scattate con la GBCamera e realizzati incollando insieme fogli A4 (figg. 1-2-3)
 
+![Gigantografia a pixel realizzata con fogli affiancati](/media/content/fields-sav-10.jpg)
+
 ## Ascoltare
 
 Ogni gigantografia avrà accanto un vero GameBoy con delle cuffie. Verranno riprodotti le versioni in 8bit dei rumori ambientali del luogo fotografato, composte per l’occasione.
+
+![Due Game Boy e cuffie esposti per l'ascolto](/media/content/fields-sav-03.jpg)
 
 Proposte di luoghi: Tangenzale Est, Parco degli Acquedotti, stazione Tuscolana, Stazione Termini
 

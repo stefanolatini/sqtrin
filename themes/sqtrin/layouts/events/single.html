@@ -1,0 +1,18 @@
+{{ define "main" }}
+<article class="page event-detail{{ if and .Params.langs (gt (len .Params.langs) 1) }} has-multilang{{ end }}">
+  <h1>{{ .Title }}</h1>
+  {{ if .Params.descriptions }}<h3 class="page-description has-multilang">{{ range $lang, $desc := .Params.descriptions }}<span class="lang-block" data-lang="{{ $lang }}">{{ $desc }}</span>{{ end }}</h3>{{ else }}{{ with .Description }}<h3 class="page-description">{{ . }}</h3>{{ end }}{{ end }}
+  <div class="event-detail-layout{{ with .Params.image }} has-flyer{{ end }}">
+    {{ with .Params.image }}
+    <a class="event-detail-flyer" href="{{ . | relURL }}" target="_blank" rel="noopener">
+      <img src="{{ . | relURL }}" alt="{{ $.Params.image_alt | default (printf "Flyer: %s" $.Title) }}">
+    </a>
+    {{ end }}
+    <div class="content">
+      {{ .Content }}
+    </div>
+  </div>
+</article>
+  {{ with .Params.author }}<span class="page-author">/// {{ . }}, </span>{{ end }}
+  {{ with .Params.date }}<span class="date">{{ dateFormat "02.01.2006" (time .) }}</span>{{ end }}
+{{ end }}
