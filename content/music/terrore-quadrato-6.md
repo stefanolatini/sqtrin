@@ -1,6 +1,6 @@
 ---
 title: "TERRORE QUADRATO 6.0"
-date: 2026-06-26
+date: 2027-12-31
 bandcamp: "https://squareterrorindustries.bandcamp.com/album/terrore-quadrato-vol-6"
 thumbnail: "/media/content/tq6.png"
 langs: ["it", "en"]
