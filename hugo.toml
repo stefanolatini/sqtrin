@@ -1,5 +1,5 @@
 baseURL = "https://squareterrorcollective.it/"
-languageCode = "en-EN"
+locale = "en-EN"
 title = "Square Terror Collective"
 theme = "sqtrin"
 
